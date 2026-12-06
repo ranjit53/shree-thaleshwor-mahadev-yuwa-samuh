@@ -350,5 +350,14 @@
     "date": "2026-10-11",
     "principalPaid": 0,
     "interestPaid": 1340
+  },
+  {
+    "id": "P-1796548165277",
+    "loanId": "L-1781110167901",
+    "memberId": "M-0005",
+    "date": "2026-11-11",
+    "principalPaid": 80235,
+    "interestPaid": 1340,
+    "remarks": "Final"
   }
 ]
