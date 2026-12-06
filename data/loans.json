@@ -92,5 +92,14 @@
     "termMonths": 6,
     "purpose": "Busness Loan",
     "status": "closed"
+  },
+  {
+    "id": "L-1796548445346",
+    "memberId": "M-0015",
+    "principal": 50000,
+    "interestRate": 15,
+    "startDate": "2026-09-11",
+    "termMonths": 6,
+    "status": "active"
   }
 ]
