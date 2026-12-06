@@ -1689,5 +1689,152 @@
     "amount": 1000,
     "date": "2026-08-10",
     "remarks": "Bulk fixed saving"
+  },
+  {
+    "id": "S-1796547554108-0",
+    "memberId": "M-0001",
+    "amount": 1000,
+    "date": "2026-10-11",
+    "remarks": "Bulk fixed saving"
+  },
+  {
+    "id": "S-1796547554108-1",
+    "memberId": "M-0002",
+    "amount": 1000,
+    "date": "2026-10-11",
+    "remarks": "Bulk fixed saving"
+  },
+  {
+    "id": "S-1796547554108-2",
+    "memberId": "M-0003",
+    "amount": 1000,
+    "date": "2026-10-11",
+    "remarks": "Bulk fixed saving"
+  },
+  {
+    "id": "S-1796547554108-3",
+    "memberId": "M-0004",
+    "amount": 1000,
+    "date": "2026-10-11",
+    "remarks": "Bulk fixed saving"
+  },
+  {
+    "id": "S-1796547554108-4",
+    "memberId": "M-0005",
+    "amount": 1000,
+    "date": "2026-10-11",
+    "remarks": "Bulk fixed saving"
+  },
+  {
+    "id": "S-1796547554108-5",
+    "memberId": "M-0006",
+    "amount": 1000,
+    "date": "2026-10-11",
+    "remarks": "Bulk fixed saving"
+  },
+  {
+    "id": "S-1796547554108-6",
+    "memberId": "M-0007",
+    "amount": 1000,
+    "date": "2026-10-11",
+    "remarks": "Bulk fixed saving"
+  },
+  {
+    "id": "S-1796547554108-7",
+    "memberId": "M-0008",
+    "amount": 1000,
+    "date": "2026-10-11",
+    "remarks": "Bulk fixed saving"
+  },
+  {
+    "id": "S-1796547554108-8",
+    "memberId": "M-0009",
+    "amount": 1000,
+    "date": "2026-10-11",
+    "remarks": "Bulk fixed saving"
+  },
+  {
+    "id": "S-1796547554108-9",
+    "memberId": "M-0010",
+    "amount": 1000,
+    "date": "2026-10-11",
+    "remarks": "Bulk fixed saving"
+  },
+  {
+    "id": "S-1796547554108-10",
+    "memberId": "M-0011",
+    "amount": 1000,
+    "date": "2026-10-11",
+    "remarks": "Bulk fixed saving"
+  },
+  {
+    "id": "S-1796547554108-11",
+    "memberId": "M-0012",
+    "amount": 1000,
+    "date": "2026-10-11",
+    "remarks": "Bulk fixed saving"
+  },
+  {
+    "id": "S-1796547554108-12",
+    "memberId": "M-0013",
+    "amount": 1000,
+    "date": "2026-10-11",
+    "remarks": "Bulk fixed saving"
+  },
+  {
+    "id": "S-1796547554108-13",
+    "memberId": "M-0014",
+    "amount": 1000,
+    "date": "2026-10-11",
+    "remarks": "Bulk fixed saving"
+  },
+  {
+    "id": "S-1796547554108-14",
+    "memberId": "M-0015",
+    "amount": 1000,
+    "date": "2026-10-11",
+    "remarks": "Bulk fixed saving"
+  },
+  {
+    "id": "S-1796547554108-15",
+    "memberId": "M-0016",
+    "amount": 1000,
+    "date": "2026-10-11",
+    "remarks": "Bulk fixed saving"
+  },
+  {
+    "id": "S-1796547554108-16",
+    "memberId": "M-0017",
+    "amount": 1000,
+    "date": "2026-10-11",
+    "remarks": "Bulk fixed saving"
+  },
+  {
+    "id": "S-1796547554108-17",
+    "memberId": "M-0018",
+    "amount": 1000,
+    "date": "2026-10-11",
+    "remarks": "Bulk fixed saving"
+  },
+  {
+    "id": "S-1796547554108-18",
+    "memberId": "M-0019",
+    "amount": 1000,
+    "date": "2026-10-11",
+    "remarks": "Bulk fixed saving"
+  },
+  {
+    "id": "S-1796547554108-19",
+    "memberId": "M-0020",
+    "amount": 1000,
+    "date": "2026-10-11",
+    "remarks": "Bulk fixed saving"
+  },
+  {
+    "id": "S-1796547554108-20",
+    "memberId": "M-0021",
+    "amount": 1000,
+    "date": "2026-10-11",
+    "remarks": "Bulk fixed saving"
   }
 ]
